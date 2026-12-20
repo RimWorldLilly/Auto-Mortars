@@ -1,17 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<packageId>Flyingstar.AutoMortarsUnofficial</packageId>
-	<name>Auto-Mortars(Unofficial)</name>
-	<author>Flyingstar</author>
-	<supportedVersions>
-	 <li>1.1</li>
-	 <li>1.2</li>
-	 <li>1.3</li>
-	 <li>1.4</li>
-	 <li>1.5</li>
-	 <li>1.6</li>
-	 <li>1.7</li>
-	</supportedVersions>
-	<description>Unofficial 1.1 update. Adds an automatic mortar. 3x3 and can hold up to 21 H.E. shells. Fires less often but more accurately than a normal mortar. Original author: Blake.
-	</description>
+  <packageId>Flyingstar.AutoMortarsUnofficial</packageId>
+  <name>Auto-Mortars (Unofficial)</name>
+  <author>Flyingstar</author>
+  <url>https://github.com/RimWorldLilly/Auto-Mortars</url>
+  <supportedVersions><li>1.1</li><li>1.2</li><li>1.3</li><li>1.4</li><li>1.5</li><li>1.6</li><li>1.7</li></supportedVersions>
+  <description>원작자 Blake의 Auto-Mortars를 바탕으로 한 비공식 업데이트입니다. 자동으로 고폭탄을 발사하는 3x3 크기의 자동 박격포 포탑을 추가합니다. 원작의 자동 포격 개념과 포탑 콘텐츠를 유지하며, 이 저장소는 비공식 유지보수 버전입니다.
+
+[주요 기능]
+• 자동 박격포: 3x3 크기의 자동 포탑이며, 전력 공급이 필요합니다. 전력 소비량은 150입니다.
+• 탄약 보관: 고폭탄(Shell_HighExplosive)을 최대 21발 보관할 수 있습니다. 탄약을 사용하므로 재장전이 필요합니다.
+• 사거리: 최소 사거리 29.9, 최대 사거리 500으로 설정되어 있습니다. 근거리 표적에는 발사할 수 없습니다.
+• 사격 특성: 조준 준비 시간은 1초, 재발사 대기 시간은 45초입니다. 긴 사거리 정확도는 99.6%이며, 발사체 폭발 반경은 3.9입니다. 일반 박격포보다 발사 간격이 길지만 명중률을 높인 설정입니다.
+• 건설 조건: 강철 250개와 산업용 부품 15개가 필요하며, Heavy 지형 지지 조건과 Mortars 연구가 요구됩니다.
+
+[출처 및 주의]
+• 원작자: Blake. 비공식 업데이트 및 현재 저장소 유지: Flyingstar.
+• About에 선언된 지원 버전은 RimWorld 1.1~1.7입니다.
+• 원본 제작물과 구분되는 비공식 버전이므로 원작과 현재 저장소의 변경 사항을 혼동하지 마세요.
+
+English
+An unofficial update of **Auto-Mortars**, originally authored by **Blake** and maintained in this repository by **Flyingstar**. It adds a 3x3 automatic mortar turret that fires high-explosive shells.
+
+The turret requires 150 power and stores up to 21 High Explosive shells. It has a minimum range of 29.9 and a maximum range of 500, so it cannot fire at nearby targets. Warmup is 1 second and burst cooldown is 45 seconds. Long-range turret accuracy is set to 99.6%, and the projectile explosion radius is 3.9.
+
+Construction requires 250 Steel and 15 industrial components, Heavy terrain affordance, and the Mortars research project. The metadata declares support for RimWorld 1.1 through 1.7. This is an unofficial continuation; original authorship belongs to Blake.
+
+More details &amp; source code: https://github.com/RimWorldLilly/Auto-Mortars#readme</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.2</modVersion>
 </ModMetaData>
