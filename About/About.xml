@@ -27,6 +27,16 @@ The turret requires 150 power and stores up to 21 High Explosive shells. It has 
 
 Construction requires 250 Steel and 15 industrial components, Heavy terrain affordance, and the Mortars research project. The metadata declares support for RimWorld 1.1 through 1.7. This is an unofficial continuation; original authorship belongs to Blake.
 
+[저작권 및 라이선스]
+저작권자: Copyright (C) 2026 Lilly
+라이선스: GNU General Public License v3.0 only (GPL-3.0-only)
+라이선스 전문: https://github.com/RimWorldLilly/Auto-Mortars/blob/main/LICENSE
+
+[Copyright &amp; License]
+Copyright holder: Copyright (C) 2026 Lilly
+License: GNU General Public License v3.0 only (GPL-3.0-only)
+Full license text: https://github.com/RimWorldLilly/Auto-Mortars/blob/main/LICENSE
+
 More details &amp; source code: https://github.com/RimWorldLilly/Auto-Mortars#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.3</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.4</modVersion>
 </ModMetaData>
