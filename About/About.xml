@@ -15,6 +15,14 @@
 • 사격 특성: 조준 준비 시간은 1초, 재발사 대기 시간은 45초입니다. 긴 사거리 정확도는 99.6%이며, 발사체 폭발 반경은 3.9입니다. 일반 박격포보다 발사 간격이 길지만 명중률을 높인 설정입니다.
 • 건설 조건: 강철 250개와 산업용 부품 15개가 필요하며, Heavy 지형 지지 조건과 Mortars 연구가 요구됩니다.
 
+
+
+[사용 방법]
+Mortars 연구를 완료한 뒤 **건축 > 보안(Security)**에서 **Auto-Mortar**를 선택해 배치합니다. 3×3 공간, Heavy 지형 지지, 강철 250개와 산업용 부품 15개가 필요합니다. 전력을 연결하고 고폭탄을 포탑에 공급하세요. 최대 21발을 보관하며 탄약이 떨어지면 재장전해야 합니다. 최소 사거리가 29.9이므로 포탑에 너무 가까운 표적은 공격할 수 없습니다.
+
+[How to use]
+Complete the **Mortars** research, then open **Architect > Security** and place **Auto-Mortar**. It occupies 3×3 cells, requires Heavy terrain affordance, 250 Steel, and 15 Industrial Components. Connect 150 power and load High Explosive shells. The turret stores up to 21 shells and must be reloaded; targets closer than its 29.9 minimum range cannot be attacked.
+
 [출처 및 주의]
 • 원작자: Blake. 비공식 업데이트 및 현재 저장소 유지: Flyingstar.
 • About에 선언된 지원 버전은 RimWorld 1.1~1.7입니다.
@@ -38,5 +46,5 @@ License: GNU General Public License v3.0 only (GPL-3.0-only)
 Full license text: https://github.com/RimWorldLilly/Auto-Mortars/blob/main/LICENSE
 
 More details &amp; source code: https://github.com/RimWorldLilly/Auto-Mortars#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.4</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.5</modVersion>
 </ModMetaData>
